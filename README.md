@@ -2,7 +2,7 @@
 
 I run day-to-day e-commerce operations for a metal handicraft brand from Hathras, India: marketplace listings, a Shopify store, GST filing and sales analysis. I use AI tools (Claude, ChatGPT, n8n) to do this work faster, and I'm working towards data analyst and AI automation roles. BCA, final year.
 
-**Portfolio:** https://claude.ai/artifact/GfnqRAKPBVr5nwRgf3LWXv
+**Portfolio:** https://kartikey-upadhyay123.github.io
 
 ### What I work on
 - **Marketplaces:** Amazon Seller Central (listings, A+ content, account health), Flipkart, Myntra, IndiaMART, Walmart US
