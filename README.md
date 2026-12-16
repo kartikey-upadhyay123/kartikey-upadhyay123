@@ -7,7 +7,7 @@ I run day-to-day e-commerce operations for a metal handicraft brand from Hathras
 ### What I work on
 - **Marketplaces:** Amazon Seller Central (listings, A+ content, account health), Flipkart, Myntra, IndiaMART, Walmart US
 - **Websites:** Shopify store setup, payments and checkout; AI website builders
-- **Finance & GST:** GSTR-1 working for 7 state GSTINs, TCS and ITC sheets, payout reconciliation, Tally Prime
+- **Finance & GST:** GSTR-1 working for 7 state GSTINs, TCS and ITC sheets, payout reconciliation
 - **Data & automation:** SQL Server (CTEs, window functions), Excel dashboards, Python (pandas, matplotlib, seaborn), n8n
 
 ### Data projects
