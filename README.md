@@ -8,7 +8,10 @@ I run day-to-day e-commerce operations for a metal handicraft brand from Hathras
 - **Marketplaces:** Amazon Seller Central (listings, A+ content, account health), Flipkart, Myntra, IndiaMART, Walmart US
 - **Websites:** Shopify store setup, payments and checkout; AI website builders
 - **Finance & GST:** GSTR-1 working for 7 state GSTINs, TCS and ITC sheets, payout reconciliation, Tally Prime
-- **Data & automation:** Excel, SQL, Python (pandas, matplotlib, seaborn), n8n
+- **Data & automation:** SQL Server (CTEs, window functions), Excel dashboards, Python (pandas, matplotlib, seaborn), n8n
+
+### Data projects
+- [Amazon Sales Analysis](https://github.com/kartikey-upadhyay123/amazon-sales-analysis) — 100,000 orders analysed in SQL Server with an Excel KPI dashboard: discounts vs order value, country and payment mix, data quality checks
 
 ### Live work
 - [kridaykraft.com](https://www.kridaykraft.com) — Shopify store I set up and run
